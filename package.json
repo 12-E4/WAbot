@@ -1,7 +1,7 @@
 {
-  "name": "knightbot",
+  "name": "𝙼.3 𝙱𝙾𝚃",
   "version": "1.0.0",
-  "description": "WhatsApp Bot",
+  "description": "Wa Bot",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
