@@ -1,16 +1,16 @@
 require('dotenv').config();
 
 const settings = {
-  packname: 'Knight Bot',
-  author: '‎',
-  botName: "Knight Bot",
-  botOwner: 'Professor', // Your name
-  ownerNumber: '919876543210', //Set your number here without + symbol, just add country code & number without any space
+  packname: '𝚖𝚎𝚜𝚑',
+  author: '𝚖𝚎𝚜𝚑卐‎',
+  botName: "𝙼.3 Bot",
+  botOwner: '𝙼𝙴𝚂𝙷', // Your name
+  ownerNumber: '254112002202', //Set your number here without + symbol, just add country code & number without any space
   giphyApiKey: 'qnl7ssQChTdPjsKta2Ax2LMaGXz303tq',
   commandMode: "public",
   maxStoreMessages: 20, 
   storeWriteInterval: 10000,
-  description: "This is a bot for managing group commands and automating tasks.",
+  description: "𝚃𝚁𝙾𝙹𝙰𝙽",
   version: "3.0.8",
   updateZipUrl: "https://github.com/mruniquehacker/Knightbot-MD/archive/refs/heads/main.zip",
   // Media / Knight API (song, video, cards, etc.)
