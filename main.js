@@ -193,15 +193,16 @@ async function handleMessages(sock, messageUpdate, printLog) {
 
             if (buttonId === 'channel') {
                 await sock.sendMessage(chatId, {
-                    text: link ? '📢 *Join our Channel:*\n${link}' : '📢 No Channel link configured.'}, { quoted: message });
+                    text: link ? `📢 *Join our Channel:*\n${link}` : '📢 No channel link configured.'
+                }, { quoted: message });
                 return;
             } else if (buttonId === 'owner') {
-                const ownerCommand = require('./commands/owner');
                 await ownerCommand(sock, chatId);
                 return;
             } else if (buttonId === 'support') {
+                const supportLink = 'https://chat.whatsapp.com/YOUR_GROUP_INVITE'; // replace or set to ''
                 await sock.sendMessage(chatId, {
-                    text: `🔗 *Support*\n\nhttps://chat.whatsapp.com/GA4WrOFythU6g3BFVubYM7?mode=wwt`
+                    text: supportLink ? `🔗 *Support*\n\n${supportLink}` : '🔗 Contact the bot owner for support.'
                 }, { quoted: message });
                 return;
             }
