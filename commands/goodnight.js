@@ -1,4 +1,5 @@
-const messages = ["Good night! Sleep well and sweet dreams 🌙✨",Rest well tonight — tomorrow is never promised🥲];
+const messages = ["Good night! Sleep well and sweet dreams 🌙✨ Rest well tonight — tomorrow is never promised🥲"
+];
 
 async function goodnightCommand(sock, chatId, message) {
     try {
