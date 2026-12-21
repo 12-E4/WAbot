@@ -1,7 +1,7 @@
 {
-  "name": "𝙼.3 𝙱𝙾𝚃",
+  "name": "m-bot",
   "version": "1.0.0",
-  "description": "Wa Bot",
+  "description": "whatsapp bot",
   "main": "index.js",
   "scripts": {
     "start": "node index.js",
