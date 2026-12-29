@@ -329,7 +329,7 @@ async function startXeonBotInc() {
                 }
 
                 await delay(1999)
-                console.log(chalk.yellow(`\n\n " + chalk.bold.blue("[ " + (global.botname || "M.3 BOT") + " ]") + "\n\n"))
+                console.log(chalk.yellow("\n\n " + chalk.bold.blue("[ " + (global.botname || "M.3 BOT") + " ]") + "\n\n"))
                 console.log(chalk.cyan('< ================================================== >'))
                 console.log(chalk.magenta(`${global.themeemoji || '•'} GITHUB: 12-E4`))
                 console.log(chalk.magenta(`${global.themeemoji || '•'} WA NUMBER: ${owner}`))
