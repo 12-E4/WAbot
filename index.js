@@ -322,14 +322,14 @@ async function startXeonBotInc() {
                 try {
                     const botNumber = XeonBotInc.user.id.split(':')[0] + '@s.whatsapp.net'
                     await XeonBotInc.sendMessage(botNumber, {
-                        text: `🤖 Bot Connected Successfully!\n\n⏰ Time: ${new Date().toLocaleString()}\n✅ Status: Online and Ready!'
-                        })
+                        text: "🤖 Bot Connected Successfully!\n\n⏰ Time: " + new Date().toLocaleString() + "\n✅ Status: Online and Ready!"
+                    })
                 } catch (error) {
                     console.error('Error sending connection message:', error.message)
                 }
 
                 await delay(1999)
-                console.log(chalk.yellow(`\n\n                  ${chalk.bold.blue(`[ ${global.botname || 'M.3 BOT'} ]`)}\n\n`))
+                console.log(chalk.yellow(`\n\n " + chalk.bold.blue("[ " + (global.botname || "M.3 BOT") + " ]") + "\n\n"))
                 console.log(chalk.cyan('< ================================================== >'))
                 console.log(chalk.magenta(`${global.themeemoji || '•'} GITHUB: 12-E4`))
                 console.log(chalk.magenta(`${global.themeemoji || '•'} WA NUMBER: ${owner}`))
